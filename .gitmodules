@@ -1,0 +1,9 @@
+[submodule "Common/PeripheralDriversSubmodule"]
+	path = Common/PeripheralDriversSubmodule
+	url = git@github.com:UCSOAR/PeripheralDriversSubmodule.git
+[submodule "Common/SoarOperatingSystem"]
+	path = Common/SoarOperatingSystem
+	url = git@github.com:UCSOAR/SoarOperatingSystem.git
+[submodule "Common/CommunicationSystemsSubmodule"]
+	path = Common/CommunicationSystemsSubmodule
+	url = git@github.com:UCSOAR/CommunicationSystemsSubmodule.git
