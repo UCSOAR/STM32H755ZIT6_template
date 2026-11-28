@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
 	<name>STM32G755ZIT6_template_CM4</name>
-	<comment></comment>
+	<comment>Dual-core template source links</comment>
 	<projects>
 	</projects>
 	<buildSpec>
@@ -28,4 +28,41 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>FreeRTOS</name>
+			<type>2</type>
+			<location>//C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Middlewares/Third_Party/FreeRTOS/Source</location>
+		</link>
+		<link>
+			<name>SOARDrivers</name>
+			<type>2</type>
+			<location>C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Common/PeripheralDriversSubmodule</location>
+		</link>
+		<link>
+			<name>SharedHAL</name>
+			<type>2</type>
+			<location>//C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Drivers/STM32H7xx_HAL_Driver/Src</location>
+		</link>
+		<link>
+			<name>SharedSystem</name>
+			<type>2</type>
+			<location>//C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Common/Src</location>
+		</link>
+		<link>
+			<name>SoarOS</name>
+			<type>2</type>
+			<location>C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Common/SoarOperatingSystem</location>
+		</link>
+		<link>
+			<name>Runtime/syscalls.c</name>
+			<type>1</type>
+			<location>//C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/CM7/Src/syscalls.c</location>
+		</link>
+		<link>
+			<name>Runtime/sysmem.c</name>
+			<type>1</type>
+			<location>//C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/CM7/Src/sysmem.c</location>
+		</link>
+	</linkedResources>
 </projectDescription>

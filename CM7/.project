@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
 	<name>STM32G755ZIT6_template_CM7</name>
-	<comment></comment>
+	<comment>CM7 application and FreeRTOS source links configured</comment>
 	<projects>
 	</projects>
 	<buildSpec>
@@ -28,4 +28,41 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>FreeRTOS</name>
+			<type>2</type>
+			<location>C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Middlewares/Third_Party/FreeRTOS/Source</location>
+		</link>
+		<link>
+			<name>SOARDrivers</name>
+			<type>2</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Common/PeripheralDriversSubmodule</locationURI>
+		</link>
+		<link>
+			<name>SharedHAL</name>
+			<type>2</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Drivers/STM32H7xx_HAL_Driver/Src</locationURI>
+		</link>
+		<link>
+			<name>SharedSystem</name>
+			<type>2</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Common/Src</locationURI>
+		</link>
+		<link>
+			<name>SoarOS</name>
+			<type>2</type>
+			<location>C:/Users/zachf/STM32CubeIDE/workspace_2.2.0/STM32G755ZIT6_template/Common/SoarOperatingSystem</location>
+		</link>
+		<link>
+			<name>Runtime/syscalls.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/CM7/Src/syscalls.c</locationURI>
+		</link>
+		<link>
+			<name>Runtime/sysmem.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/CM7/Src/sysmem.c</locationURI>
+		</link>
+	</linkedResources>
 </projectDescription>
